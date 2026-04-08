@@ -1,0 +1,27 @@
+#search-newsletter {
+  border: 2px solid #666;
+  border-radius: 0.5rem;
+  width: 90%;
+}
+
+#search-newsletter i {
+  font-size: 1.3rem;
+}
+
+.list-newsletter {
+  list-style: none;
+}
+
+.list-newsletter li {
+  font-size: 1.4rem;
+}
+
+#news-letter-container {
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  #search-newsletter {
+    width: 60%;
+  }
+}

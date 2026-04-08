@@ -1,0 +1,32 @@
+#banner-carrousel {
+  margin: 0 auto;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+  background: transparent;
+}
+
+.banner-description {
+  position: absolute;
+  width: 70%;
+  text-align: center;
+  bottom: 10%;
+  right: 12%;
+  padding: 1rem;
+  background-color: #333;
+}
+
+@media (min-width: 1024px) {
+  .banner-description {
+    bottom: 15%;
+  }
+
+  .banner-description h4 {
+    font-size: 2.3rem;
+  }
+
+  .banner-description p {
+    font-size: 1.3rem;
+  }
+}

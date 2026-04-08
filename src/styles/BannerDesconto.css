@@ -1,0 +1,28 @@
+#banner-desconto {
+  background-color: #111;
+  margin: 0 auto;
+}
+
+.description-desconto h1 {
+  font-size: 2rem;
+}
+
+.image-desconto {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.image-desconto img {
+  height: 350px;
+}
+
+@media (min-width: 768px) {
+  .image-desconto {
+    text-align: start;
+    margin-top: 0;
+  }
+
+  #banner-desconto {
+    margin-top: 2rem;
+  }
+}

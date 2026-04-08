@@ -1,0 +1,24 @@
+.navbar {
+  background-color: #c09578;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.nav-link,
+.navbar-nav .nav-link.active {
+  color: #fff;
+}
+
+.nav-link:hover,
+.navbar-nav .nav-link.active:hover {
+  color: #222;
+}
+
+@media (min-width: 1024px) {
+  .navbar-collapse {
+    background-color: #c09578;
+    padding-left: 6rem;
+  }
+}

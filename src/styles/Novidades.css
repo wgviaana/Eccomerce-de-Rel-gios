@@ -1,0 +1,34 @@
+#novidades-container {
+  margin: 0 auto;
+}
+
+#novidades-description {
+  background-color: #111;
+}
+
+.title-novidades {
+  text-align: center;
+}
+
+.card-product {
+  border: 1px solid #666;
+  padding: 1rem;
+}
+
+.parag-gold {
+  color: #c09578;
+}
+
+.image-product {
+  height: 200px;
+}
+
+.products-title {
+  font-size: 2rem;
+}
+
+@media (min-width: 768px) {
+  .title-novidades {
+    text-align: start;
+  }
+}

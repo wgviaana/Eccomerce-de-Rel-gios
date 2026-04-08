@@ -1,0 +1,41 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+}
+
+body {
+  background-color: rgb(37, 37, 37);
+}
+
+h2,
+.row,
+.row > *,
+p,
+.container,
+.container-fluid {
+  margin: 0;
+  padding: 0;
+}
+
+.btn-site {
+  border: 1px solid #c09578;
+  color: #fff;
+}
+
+.btn-site:hover {
+  border-color: #c09578;
+  background-color: #c09578;
+}
+
+.title-colors {
+  color: #c09578;
+}
+
+.parag-gray {
+  color: #666;
+}
+
+.list-info {
+  list-style: none;
+  line-height: 1.8rem;
+}

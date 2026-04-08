@@ -1,0 +1,44 @@
+.img-info {
+  width: 100%;
+  height: 200px;
+}
+
+.box-image {
+  cursor: pointer;
+  transition: 0.5s;
+  border: 3px solid #333;
+}
+
+.box-image:hover {
+  border: 3px solid #c09578;
+}
+
+.page-info {
+  border: 2px solid #555;
+  border-top: none;
+}
+
+.list-gray {
+  color: #666;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.list-gray:hover {
+  color: #c09578;
+}
+
+.fone-info {
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .information-container {
+    margin-top: 1.7rem;
+  }
+
+  .img-info {
+    height: 150px;
+  }
+}
